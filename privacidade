@@ -1,1 +1,926 @@
 
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Privacidade e Proteção de Dados | Psicologia Clínica</title>
+  <meta name="description" content="Informação sobre os termos e condições do formulário de contacto e a política de privacidade e proteção de dados pessoais.">
+
+  <meta name="theme-color" content="#172b2b">
+
+  <style>
+    :root {
+      --ink: #172b2b;
+      --ink-2: #304545;
+      --muted: #667775;
+      --paper: #f6f7f3;
+      --white: #ffffff;
+      --line: #dce4df;
+      --sage: #dce6dd;
+      --sage-2: #edf2ed;
+      --teal: #47766e;
+      --teal-dark: #315b54;
+      --gold: #b58d57;
+      --shadow: 0 16px 48px rgba(23, 43, 43, .07);
+      --radius: 18px;
+      --max-width: 1080px;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      color: var(--ink);
+      background: var(--paper);
+      font-family: Inter, "Segoe UI", Arial, sans-serif;
+      font-size: 16px;
+      line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a {
+      color: var(--teal-dark);
+      text-decoration-thickness: 1px;
+      text-underline-offset: 3px;
+    }
+
+    a:hover {
+      color: var(--gold);
+    }
+
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: rgba(246, 247, 243, .94);
+      border-bottom: 1px solid var(--line);
+      backdrop-filter: blur(14px);
+    }
+
+    .topbar-inner {
+      width: min(var(--max-width), calc(100% - 48px));
+      min-height: 76px;
+      margin: auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 13px;
+      color: var(--ink);
+      text-decoration: none;
+    }
+
+    .brand-mark {
+      display: grid;
+      place-items: center;
+      width: 43px;
+      height: 43px;
+      border: 1px solid var(--gold);
+      border-radius: 50%;
+      color: var(--teal-dark);
+      font-family: Georgia, serif;
+      font-size: 25px;
+    }
+
+    .brand-name {
+      font-size: 13px;
+      font-weight: 650;
+      letter-spacing: .08em;
+      line-height: 1.35;
+      text-transform: uppercase;
+    }
+
+    .back-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      color: var(--ink-2);
+      font-size: 13px;
+      font-weight: 600;
+      text-decoration: none;
+      transition: color .2s ease;
+    }
+
+    .back-link:hover {
+      color: var(--teal);
+    }
+
+    main {
+      width: min(850px, calc(100% - 48px));
+      margin: auto;
+      padding: 82px 0 100px;
+    }
+
+    .hero {
+      margin-bottom: 48px;
+    }
+
+    .eyebrow {
+      margin: 0 0 15px;
+      color: var(--teal);
+      font-size: 11px;
+      font-weight: 750;
+      letter-spacing: .19em;
+      text-transform: uppercase;
+    }
+
+    h1 {
+      max-width: 760px;
+      margin: 0;
+      color: var(--ink);
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: clamp(38px, 6vw, 61px);
+      font-weight: 400;
+      letter-spacing: -.035em;
+      line-height: 1.12;
+    }
+
+    .hero-description {
+      max-width: 670px;
+      margin: 22px 0 0;
+      color: var(--muted);
+      font-size: 16px;
+      line-height: 1.8;
+    }
+
+    .gold-line {
+      width: 62px;
+      height: 2px;
+      margin-top: 30px;
+      background: var(--gold);
+    }
+
+    .accordion {
+      display: grid;
+      gap: 17px;
+    }
+
+    .accordion-item {
+      overflow: hidden;
+      background: var(--white);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      transition: border-color .2s ease, box-shadow .2s ease;
+    }
+
+    .accordion-item.open {
+      border-color: #b9cbc1;
+      box-shadow: 0 18px 50px rgba(23, 43, 43, .09);
+    }
+
+    .accordion-trigger {
+      width: 100%;
+      min-height: 94px;
+      padding: 24px 28px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+      border: 0;
+      background: transparent;
+      color: var(--ink);
+      font: inherit;
+      text-align: left;
+      cursor: pointer;
+    }
+
+    .accordion-trigger:hover {
+      background: #fbfcfa;
+    }
+
+    .accordion-heading {
+      display: flex;
+      align-items: center;
+      gap: 19px;
+    }
+
+    .accordion-number {
+      flex: 0 0 auto;
+      color: var(--gold);
+      font-family: Georgia, serif;
+      font-size: 20px;
+    }
+
+    .accordion-title {
+      display: block;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: clamp(19px, 2.5vw, 23px);
+      font-weight: 400;
+      line-height: 1.35;
+    }
+
+    .accordion-symbol {
+      flex: 0 0 34px;
+      width: 34px;
+      height: 34px;
+      display: grid;
+      place-items: center;
+      border: 1px solid var(--line);
+      border-radius: 50%;
+      color: var(--teal);
+      font-size: 22px;
+      font-weight: 300;
+      transition: transform .25s ease, background .25s ease;
+    }
+
+    .accordion-item.open .accordion-symbol {
+      transform: rotate(45deg);
+      background: var(--sage-2);
+    }
+
+    .accordion-panel {
+      display: none;
+      padding: 0 34px 35px 75px;
+      color: var(--ink-2);
+      animation: reveal .25s ease;
+    }
+
+    .accordion-item.open .accordion-panel {
+      display: block;
+    }
+
+    @keyframes reveal {
+      from {
+        opacity: 0;
+        transform: translateY(-5px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .accordion-panel h3 {
+      margin: 28px 0 9px;
+      color: var(--ink);
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 19px;
+      font-weight: 400;
+    }
+
+    .accordion-panel h3:first-child {
+      margin-top: 4px;
+    }
+
+    .accordion-panel p {
+      margin: 0 0 15px;
+      font-size: 14px;
+      line-height: 1.85;
+    }
+
+    .accordion-panel ul {
+      margin: 10px 0 18px;
+      padding-left: 21px;
+    }
+
+    .accordion-panel li {
+      margin: 7px 0;
+      padding-left: 4px;
+      font-size: 14px;
+      line-height: 1.75;
+    }
+
+    .info-note {
+      margin-top: 24px;
+      padding: 17px 19px;
+      background: var(--sage-2);
+      border-left: 3px solid var(--gold);
+      border-radius: 0 10px 10px 0;
+      color: var(--ink-2);
+      font-size: 13px;
+      line-height: 1.7;
+    }
+
+    .footer {
+      padding: 35px 24px;
+      background: var(--ink);
+      color: rgba(255,255,255,.75);
+    }
+
+    .footer-inner {
+      width: min(var(--max-width), 100%);
+      margin: auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 25px;
+    }
+
+    .footer-brand {
+      color: white;
+      font-family: Georgia, serif;
+      font-size: 17px;
+    }
+
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+
+    .footer-links a {
+      color: rgba(255,255,255,.75);
+      font-size: 12px;
+      text-decoration: none;
+    }
+
+    .footer-links a:hover {
+      color: white;
+    }
+
+    .footer-copy {
+      margin-top: 20px;
+      color: rgba(255,255,255,.48);
+      font-size: 11px;
+    }
+
+    .back-top {
+      position: fixed;
+      right: 24px;
+      bottom: 24px;
+      z-index: 10;
+      width: 43px;
+      height: 43px;
+      display: grid;
+      place-items: center;
+      border: 1px solid rgba(255,255,255,.2);
+      border-radius: 50%;
+      background: var(--teal-dark);
+      color: white;
+      font-size: 20px;
+      text-decoration: none;
+      box-shadow: 0 5px 20px rgba(0,0,0,.15);
+      transition: transform .2s ease, background .2s ease;
+    }
+
+    .back-top:hover {
+      transform: translateY(-3px);
+      background: var(--gold);
+      color: white;
+    }
+
+    @media (max-width: 700px) {
+      .topbar-inner {
+        width: calc(100% - 36px);
+        min-height: 68px;
+      }
+
+      .brand-name {
+        max-width: 180px;
+        font-size: 11px;
+      }
+
+      main {
+        width: calc(100% - 36px);
+        padding: 58px 0 70px;
+      }
+
+      .hero {
+        margin-bottom: 34px;
+      }
+
+      .accordion-trigger {
+        min-height: 82px;
+        padding: 20px;
+      }
+
+      .accordion-heading {
+        gap: 12px;
+      }
+
+      .accordion-panel {
+        padding: 0 21px 27px;
+      }
+
+      .footer-inner {
+        align-items: flex-start;
+        flex-direction: column;
+      }
+
+      .footer-links {
+        gap: 14px;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+
+      *, *::before, *::after {
+        animation-duration: .01ms !important;
+        transition-duration: .01ms !important;
+      }
+    }
+  </style>
+</head>
+
+<body id="top">
+
+  <header class="topbar">
+    <div class="topbar-inner">
+
+      <a class="brand" href="index.html" aria-label="Voltar à página principal">
+        <span class="brand-mark" aria-hidden="true">ψ</span>
+        <span class="brand-name">Psicologia Clínica<br>Desenvolvimento e Intervenção</span>
+      </a>
+
+      <a class="back-link" href="index.html">
+        <span aria-hidden="true">←</span>
+        Página principal
+      </a>
+
+    </div>
+  </header>
+
+  <main>
+
+    <section class="hero">
+      <p class="eyebrow">Informação institucional</p>
+      <h1>Privacidade e proteção de dados.</h1>
+      <p class="hero-description">
+        A proteção dos dados pessoais e o respeito pela privacidade são
+        princípios fundamentais. Nesta página encontra informação sobre
+        a utilização do formulário de contacto e sobre o tratamento de
+        dados pessoais associado a este website.
+      </p>
+      <div class="gold-line"></div>
+    </section>
+
+    <section class="accordion" aria-label="Informação sobre privacidade">
+
+      <!-- PAINEL 1 -->
+      <article class="accordion-item">
+        <h2 style="margin:0">
+          <button
+            class="accordion-trigger"
+            type="button"
+            aria-expanded="false"
+            aria-controls="panel-contacto"
+            id="trigger-contacto">
+
+            <span class="accordion-heading">
+              <span class="accordion-number">01</span>
+              <span class="accordion-title">
+                Termos e Condições do Formulário de Contacto
+              </span>
+            </span>
+
+            <span class="accordion-symbol" aria-hidden="true">+</span>
+          </button>
+        </h2>
+
+        <div
+          class="accordion-panel"
+          id="panel-contacto"
+          role="region"
+          aria-labelledby="trigger-contacto">
+
+          <h3>1. Finalidade do formulário</h3>
+          <p>
+            O formulário de contacto disponibilizado neste website destina-se
+            exclusivamente a permitir o envio de pedidos de informação,
+            esclarecimento ou contacto relacionados com a atividade
+            profissional e os serviços apresentados.
+          </p>
+          <p>
+            A informação fornecida será utilizada para responder ao pedido
+            apresentado e, quando aplicável, para estabelecer contacto
+            relativamente a uma eventual marcação ou prestação de serviços.
+          </p>
+
+          <h3>2. Informação solicitada</h3>
+          <p>
+            O formulário poderá solicitar dados como o nome, endereço de
+            correio eletrónico, localização e outras informações estritamente
+            necessárias à compreensão e resposta ao pedido.
+          </p>
+          <p>
+            Recomenda-se que não sejam incluídos no formulário dados de saúde,
+            informação clínica detalhada ou outros elementos pessoais
+            particularmente sensíveis. O formulário não se destina à
+            comunicação de situações urgentes nem à realização de consultas
+            ou avaliações psicológicas.
+          </p>
+
+          <h3>3. Tratamento e proteção dos dados</h3>
+          <p>
+            Os dados enviados serão tratados de forma confidencial e utilizados
+            apenas para as finalidades relacionadas com o pedido apresentado,
+            respeitando os princípios de licitude, lealdade, transparência,
+            minimização, limitação das finalidades e segurança previstos no
+            Regulamento Geral sobre a Proteção de Dados (RGPD).
+          </p>
+          <p>
+            Serão adotadas medidas técnicas e organizativas adequadas para
+            proteger a informação contra o acesso, divulgação, alteração,
+            perda ou destruição não autorizados, tendo em conta a natureza
+            dos dados e os riscos associados ao seu tratamento.
+          </p>
+
+          <h3>4. Comunicação a terceiros</h3>
+          <p>
+            Os dados pessoais não serão vendidos nem disponibilizados a
+            terceiros para fins comerciais. Poderão, contudo, ser tratados
+            por prestadores de serviços técnicos necessários ao funcionamento
+            do website ou do formulário, designadamente serviços de alojamento
+            ou processamento de mensagens, mediante condições adequadas de
+            confidencialidade e segurança.
+          </p>
+          <p>
+            A comunicação de dados a outras entidades poderá ainda ocorrer
+            quando seja legalmente exigida ou necessária ao cumprimento de
+            uma obrigação jurídica.
+          </p>
+
+          <h3>5. Direitos do titular dos dados</h3>
+          <p>
+            Nos termos e dentro dos limites previstos no RGPD, o titular dos
+            dados poderá exercer os direitos de acesso, retificação,
+            apagamento, limitação do tratamento, oposição e portabilidade,
+            quando aplicáveis.
+          </p>
+          <p>
+            Poderá igualmente retirar o consentimento quando o tratamento
+            se baseie nesse fundamento, sem comprometer a licitude do
+            tratamento realizado anteriormente à retirada.
+          </p>
+          <p>
+            Para exercer estes direitos, poderá utilizar o endereço:
+            <a href="mailto:consultpsicologs@gmail.com">
+              consultpsicologs@gmail.com
+            </a>.
+            Poderá ser solicitada informação adicional, de forma proporcional,
+            para confirmar a identidade do requerente. Não deverá enviar
+            documentos de identificação sem pedido prévio e justificação
+            adequada.
+          </p>
+
+          <h3>6. Envio do formulário</h3>
+          <p>
+            O envio do formulário pressupõe que o utilizador leu a informação
+            disponibilizada nesta página e que fornece voluntariamente os
+            dados necessários à resposta ao seu pedido.
+          </p>
+          <p>
+            O envio não constitui, por si só, consentimento genérico para
+            tratamentos de dados não relacionados com a finalidade do
+            contacto, nem estabelece automaticamente uma relação
+            profissional ou clínica.
+          </p>
+          <p>
+            O pedido de contacto não corresponde a uma marcação confirmada.
+            A eventual marcação dependerá de confirmação posterior.
+          </p>
+
+          <h3>7. Alterações</h3>
+          <p>
+            Os presentes termos poderão ser atualizados sempre que se
+            justifique, nomeadamente em consequência de alterações
+            legislativas, técnicas ou dos procedimentos associados ao
+            funcionamento do website.
+          </p>
+
+          <div class="info-note">
+            Para questões relacionadas com o formulário ou com o tratamento
+            dos dados enviados, poderá contactar:
+            <a href="mailto:consultpsicologs@gmail.com">
+              consultpsicologs@gmail.com
+            </a>.
+          </div>
+
+        </div>
+      </article>
+
+      <!-- PAINEL 2 -->
+      <article class="accordion-item">
+        <h2 style="margin:0">
+          <button
+            class="accordion-trigger"
+            type="button"
+            aria-expanded="false"
+            aria-controls="panel-privacidade"
+            id="trigger-privacidade">
+
+            <span class="accordion-heading">
+              <span class="accordion-number">02</span>
+              <span class="accordion-title">Política de Privacidade</span>
+            </span>
+
+            <span class="accordion-symbol" aria-hidden="true">+</span>
+          </button>
+        </h2>
+
+        <div
+          class="accordion-panel"
+          id="panel-privacidade"
+          role="region"
+          aria-labelledby="trigger-privacidade">
+
+          <h3>1. Enquadramento</h3>
+          <p>
+            A presente Política de Privacidade descreve os princípios e
+            procedimentos aplicáveis à recolha, utilização, conservação e
+            proteção de dados pessoais no âmbito deste website.
+          </p>
+          <p>
+            O tratamento de dados pessoais é realizado em conformidade com
+            o Regulamento (UE) 2016/679, de 27 de abril de 2016 (Regulamento
+            Geral sobre a Proteção de Dados — RGPD), e com a legislação
+            nacional aplicável em matéria de proteção de dados pessoais.
+          </p>
+
+          <h3>2. Responsável pelo tratamento</h3>
+          <p>
+            O responsável pelo tratamento dos dados pessoais é:
+          </p>
+          <ul>
+            <li>
+              <strong>Responsável:</strong>
+              [Nome ou designação do responsável pelo tratamento]
+            </li>
+            <li>
+              <strong>Morada:</strong> [Morada completa]
+            </li>
+            <li>
+              <strong>Correio eletrónico:</strong>
+              <a href="mailto:consultpsicologs@gmail.com">
+                consultpsicologs@gmail.com
+              </a>
+            </li>
+            <li>
+              <strong>Telefone:</strong> [+351 ...]
+            </li>
+          </ul>
+
+          <h3>3. Dados pessoais recolhidos</h3>
+          <p>
+            Os dados pessoais poderão ser recolhidos através dos seguintes
+            meios:
+          </p>
+          <ul>
+            <li>
+              <strong>Formulário de contacto:</strong> nome, endereço de
+              correio eletrónico, localização e informação facultada
+              voluntariamente pelo utilizador.
+            </li>
+            <li>
+              <strong>Comunicação direta:</strong> dados fornecidos pelo
+              utilizador através de correio eletrónico ou de outros meios
+              de contacto disponibilizados.
+            </li>
+            <li>
+              <strong>Dados técnicos de navegação:</strong> endereço IP,
+              tipo de navegador, sistema operativo, páginas consultadas,
+              data, hora e informação técnica relativa ao acesso, quando
+              recolhidos pelo alojamento ou por serviços técnicos associados.
+            </li>
+          </ul>
+          <p>
+            Não se pretende recolher, através deste website, informação
+            clínica ou dados relativos à saúde. Caso o utilizador decida
+            transmitir voluntariamente esse tipo de informação, o seu
+            tratamento deverá ser avaliado à luz das exigências legais
+            específicas aplicáveis a dados de categoria especial.
+          </p>
+
+          <h3>4. Finalidades e fundamentos do tratamento</h3>
+          <p>
+            Os dados pessoais poderão ser tratados para as seguintes
+            finalidades:
+          </p>
+          <ul>
+            <li>Responder a pedidos de informação e contacto;</li>
+            <li>Gerir pedidos de marcação e comunicações subsequentes;</li>
+            <li>Assegurar o funcionamento técnico e a segurança do website;</li>
+            <li>
+              Cumprir obrigações legais e responder a solicitações legítimas
+              de autoridades competentes.
+            </li>
+          </ul>
+          <p>
+            Consoante a finalidade concreta, o tratamento poderá fundamentar-se
+            em diligências pré-contratuais a pedido do titular, no cumprimento
+            de obrigações jurídicas, no interesse legítimo do responsável
+            pelo tratamento ou no consentimento, quando este seja exigido
+            e constitua o fundamento adequado.
+          </p>
+
+          <h3>5. Conservação dos dados</h3>
+          <p>
+            Os dados pessoais serão conservados apenas durante o período
+            necessário à finalidade para a qual foram recolhidos, sem
+            prejuízo de prazos de conservação legalmente exigidos ou da
+            necessidade de conservação para o exercício ou defesa de direitos.
+          </p>
+          <p>
+            Os pedidos de contacto que não originem uma relação profissional
+            serão, em princípio, eliminados quando deixarem de ser necessários
+            para a resposta e gestão do pedido, salvo fundamento legítimo
+            para conservação posterior.
+          </p>
+
+          <h3>6. Partilha e comunicação de dados</h3>
+          <p>
+            Os dados pessoais não são comercializados nem cedidos a terceiros
+            para fins de publicidade ou marketing alheios às finalidades
+            descritas nesta política.
+          </p>
+          <p>
+            Poderá existir acesso aos dados por prestadores de serviços que
+            assegurem o alojamento, manutenção, segurança ou funcionamento
+            do website e dos mecanismos de contacto. Sempre que aplicável,
+            esses prestadores atuarão de acordo com instruções adequadas e
+            com garantias contratuais de proteção dos dados.
+          </p>
+          <p>
+            Os dados poderão ainda ser comunicados a autoridades públicas
+            quando tal seja exigido por lei.
+          </p>
+
+          <h3>7. Segurança da informação</h3>
+          <p>
+            São adotadas medidas técnicas e organizativas destinadas a
+            preservar a confidencialidade, integridade e disponibilidade
+            dos dados pessoais, procurando prevenir o acesso não autorizado,
+            a divulgação indevida, a alteração ou a perda de informação.
+          </p>
+          <p>
+            Apesar das medidas implementadas, nenhum sistema de transmissão
+            ou armazenamento eletrónico pode garantir segurança absoluta.
+            O utilizador deverá evitar a transmissão de informação clínica
+            ou particularmente sensível através de canais de contacto
+            genéricos.
+          </p>
+
+          <h3>8. Direitos dos titulares dos dados</h3>
+          <p>
+            O titular dos dados poderá exercer, nos termos e dentro dos
+            limites previstos no RGPD, os seguintes direitos:
+          </p>
+          <ul>
+            <li>Direito de acesso aos dados pessoais;</li>
+            <li>Direito de retificação dos dados inexatos ou incompletos;</li>
+            <li>Direito ao apagamento dos dados, quando aplicável;</li>
+            <li>Direito à limitação do tratamento;</li>
+            <li>Direito de oposição ao tratamento, quando aplicável;</li>
+            <li>Direito à portabilidade, quando legalmente previsto;</li>
+            <li>
+              Direito de retirar o consentimento, quando este seja o
+              fundamento do tratamento.
+            </li>
+          </ul>
+          <p>
+            Os pedidos poderão ser enviados para
+            <a href="mailto:consultpsicologs@gmail.com">
+              consultpsicologs@gmail.com
+            </a>.
+            Poderá ser solicitada informação adicional estritamente
+            necessária para confirmar a identidade do requerente.
+          </p>
+          <p>
+            O titular tem ainda o direito de apresentar reclamação junto
+            da autoridade de controlo competente em Portugal:
+            <a href="https://www.cnpd.pt/"
+               target="_blank"
+               rel="noopener noreferrer">
+              Comissão Nacional de Proteção de Dados (CNPD)
+            </a>.
+          </p>
+
+          <h3>9. Cookies e tecnologias de rastreio</h3>
+          <p>
+            Este website foi concebido para não utilizar cookies próprios
+            ou de terceiros destinados a rastrear os utilizadores ou a
+            analisar o seu comportamento de navegação.
+          </p>
+          <p>
+            Esta indicação deverá ser confirmada através da verificação
+            da configuração efetiva do website, do alojamento e de eventuais
+            serviços externos integrados. Os cookies estritamente necessários
+            ao funcionamento técnico, caso existam, deverão ser identificados
+            de forma adequada.
+          </p>
+
+          <h3>10. Ligações para websites externos</h3>
+          <p>
+            Este website poderá incluir ligações para páginas ou serviços
+            externos. A utilização dessas páginas está sujeita às respetivas
+            políticas de privacidade e condições de utilização, pelas quais
+            o responsável por este website não assume responsabilidade.
+          </p>
+          <p>
+            Recomenda-se a consulta das políticas de privacidade dos
+            websites externos antes de fornecer quaisquer dados pessoais.
+          </p>
+
+          <h3>11. Alterações à Política de Privacidade</h3>
+          <p>
+            A presente política poderá ser revista e atualizada sempre que
+            necessário, designadamente em consequência de alterações
+            legislativas, regulamentares, técnicas ou organizativas.
+          </p>
+          <p>
+            A versão atualizada será disponibilizada nesta página,
+            acompanhada da respetiva data de atualização ou entrada em vigor.
+          </p>
+
+          <h3>12. Contactos</h3>
+          <p>
+            Para questões relacionadas com a presente Política de Privacidade,
+            o tratamento de dados pessoais ou o exercício dos direitos
+            previstos no RGPD, poderá contactar o responsável pelo tratamento
+            através dos seguintes meios:
+          </p>
+          <ul>
+            <li>
+              <strong>Correio eletrónico:</strong>
+              <a href="mailto:consultpsicologs@gmail.com">
+                consultpsicologs@gmail.com
+              </a>
+            </li>
+            <li><strong>Telefone:</strong> [+351 ...]</li>
+            <li><strong>Morada:</strong> [Morada completa]</li>
+          </ul>
+
+          <div class="info-note">
+            <strong>Data de entrada em vigor:</strong>
+            21 de dezembro de 2026.
+          </div>
+
+        </div>
+      </article>
+
+    </section>
+
+    <div class="info-note" style="margin-top:30px">
+      A informação apresentada tem caráter geral e informativo. Antes da
+      publicação, deverão ser preenchidos os elementos de identificação do
+      responsável pelo tratamento e confirmadas as características efetivas
+      do website, do alojamento, do formulário e de quaisquer serviços
+      externos integrados.
+    </div>
+
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <div>
+        <div class="footer-brand">Psicologia Clínica</div>
+        <div class="footer-copy">
+          © <span id="current-year"></span> · Todos os direitos reservados.
+        </div>
+      </div>
+
+      <nav class="footer-links" aria-label="Navegação do rodapé">
+        <a href="index.html">Página principal</a>
+        <a href="index.html#servicos">Serviços</a>
+        <a href="index.html#contactos">Contactos</a>
+      </nav>
+    </div>
+  </footer>
+
+  <a class="back-top" href="#top" aria-label="Voltar ao início">↑</a>
+
+  <script>
+    // Atualização automática do ano no rodapé.
+    document.getElementById("current-year").textContent =
+      new Date().getFullYear();
+
+    // Os dois painéis funcionam de forma independente.
+    document.querySelectorAll(".accordion-trigger").forEach((trigger) => {
+      trigger.addEventListener("click", () => {
+        const expanded = trigger.getAttribute("aria-expanded") === "true";
+        const panelId = trigger.getAttribute("aria-controls");
+        const panel = document.getElementById(panelId);
+        const item = trigger.closest(".accordion-item");
+
+        trigger.setAttribute("aria-expanded", String(!expanded));
+        item.classList.toggle("open", !expanded);
+        panel.setAttribute("aria-hidden", String(expanded));
+      });
+    });
+
+    // Estado inicial dos painéis.
+    document.querySelectorAll(".accordion-panel").forEach((panel) => {
+      panel.setAttribute("aria-hidden", "true");
+    });
+  </script>
+
+</body>
+</html>
+
